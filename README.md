@@ -1,6 +1,9 @@
 This school project focuses on how businesses can make predictions on customers using the KNN algorithm
 
-## What I learned
+# Results
+![Confusion matrix output](confusion_matrix.png)
+
+# What I learned
 - Machine learning algorithms
 - pandas, numpy, matplotlib, scikit-learn python libraries for data manipulation and visualization
 - How to evaluate and visualize the accuracy of machine learning algorithms
